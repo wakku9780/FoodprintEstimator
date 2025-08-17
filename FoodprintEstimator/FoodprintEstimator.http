@@ -1,0 +1,6 @@
+@FoodprintEstimator_HostAddress = http://localhost:5223
+
+GET {{FoodprintEstimator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
